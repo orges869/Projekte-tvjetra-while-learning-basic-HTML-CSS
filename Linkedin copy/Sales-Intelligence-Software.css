@@ -1,0 +1,339 @@
+.header-li-float-left {
+	float: left;
+	list-style-type: none;
+}
+#logo {
+	width: 135px;
+	height: 80px;
+	margin-left: 225px;
+	margin-right: 810px; 
+	margin-top: -4px;
+}
+#sign-in {
+	border-radius: 35px;
+	background-color: white;
+	color: blue;
+	border-color: blue;
+	border: 1px solid;
+	padding: 12px 26px;
+	font-family: monospace;
+	font-size: 15px;
+	font-weight: bold;
+	margin-top: 16px;
+}
+#join-now {
+	font-family: monospace;
+	font-weight: bold;
+	margin-left: 30px;
+	color: grey;
+	font-size: 17px;
+	margin-top: 24px;
+    margin-right: 20px;
+}
+a {
+    text-decoration: none;
+}
+#search {
+    width: 21x;
+    height: 17px;
+    margin-top: 5px;
+    margin-left: 10px;
+}
+#box-1 {
+    width: 1175px;
+    height: 30px;
+    background-color: white;
+    border: 1px solid;
+    border-color: grey;
+    display: inline-block;
+    border-radius: 5px;
+    margin-left: 225px;
+}
+#box-p {
+    margin-top: -20px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+    color: grey;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+#used-b {
+    background-color: white;
+    margin-left: 225px;
+    padding: 5px 15px;
+    color: black;
+    font-family: sans-serif;
+    font-size: 15px;
+    border: 1px solid;
+    border-color: grey;
+    border-radius: 30px;
+}
+#see-products-p {
+    font-family: sans-serif;
+    font-size: 15px;
+    margin-top: -23px;
+    margin-bottom: 30px;
+    margin-left: 330px;
+    border-left: 1px solid;
+    border-color: grey;
+    padding-left: 15px;
+}
+main {
+    background-color: #e5e5fc;
+    padding-left: 220px;
+    height: 390px;
+    margin-bottom: 50px;
+}
+h2 {
+    font-size: 44px;
+    color: #0A66C2;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    padding-top: 22px;
+    margin-bottom: 45px;
+}
+#main_item-1 {
+    font-family: sans-serif;
+    font-size: 16px;
+    color: #838383;
+    line-height: 8px;
+}
+#main_item-2 {
+    font-family: sans-serif;
+    font-size: 16px;
+    color: #838383;
+    line-height: 8px;
+}
+#main_item-3 {
+    font-family: sans-serif;
+    font-size: 16px;
+    color: #838383;
+    line-height: 8px;
+}
+#main_item-4 {
+    font-family: sans-serif;
+    font-size: 16px;
+    color: #838383;
+    line-height: 8px;
+}
+#main-last {
+    font-size: 14px;
+    color: #7c7b7b;
+    font-weight: bold;
+    margin-top: 90px;
+    font-family: sans-serif;
+}
+#main-img {
+    height: 250px;
+    width: 250px;
+    margin-left: 65%;
+    margin-top: -255px;
+    padding-bottom: 28px;
+}
+#img1, #img2, #img3, #img4, #img5 {
+    width: 48px;
+    height: 48px;
+    float: left;
+    margin-right: 22px;
+}
+#rule-under {
+    width: 750px;
+    color: #a4a1a1;
+    opacity: 0.6;
+    margin-right: 50%; 
+}
+.buttons {
+    color: #0A66C2;
+    border: 2px solid;
+    border-color: #0A66C2;
+    background-color: white;
+    border-radius: 25px;
+    padding: 6px 22px;
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: 100;
+    margin-left: 610px;
+    font-weight: bold;
+    position: relative;
+    bottom: 110px;
+}
+.p1 {
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: bold;
+    line-height: 5px;
+    padding-top: 15px;
+}
+.p2 {
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #242323;
+}
+.p3 {
+    margin-left: 70px;
+    font-family: sans-serif;
+    font-weight: 100;
+    font-size: 14px;
+    color: #808080;
+}
+.box {
+    margin-left: 220px;
+}
+article {
+    margin-left: 77%;
+    margin-top: -855px;
+}
+#article_item-1 {
+    font-size: 22px;
+    font-family: sans-serif;
+    font-weight: 100;
+    color: #1d1c1c;
+    margin-left: -70px;
+}
+#article-img {
+    float: left;
+    width: 55px;
+    height: 55px;
+    margin-left: -78px;
+    margin-right: 4px;
+    margin-top: -620px;
+}
+.bold {
+    font-weight: bold;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+.grey {
+    color: #7f7e7eb7;
+    font-family: sans-serif;
+    font-size: 13px;
+    margin-bottom: 45px;
+}
+#article-img2 {
+    float: left;
+    width: 45px;
+    height: 50px;
+    margin-left: -72px;
+    margin-right: 4px;
+    margin-top: -460px;
+}
+#article-img3 {
+    float: left;
+    width: 95px;
+    height: 85px;
+    margin-left: -100px;
+    margin-right: 4px;
+    margin-top: -335px;
+}
+a {
+    text-decoration: none;
+    color: grey;    
+}
+footer {
+    margin-top: 445px;
+}
+#footer-pic {
+	width: 115px;
+	height: 70px;
+	padding-top: 40px;
+	margin-left: 135px;
+	margin-right: 115px;
+}
+.footer-text {
+	list-style-type: none;
+	float: left;
+	font-family: Arial, Helvetica, sans-serif;
+	margin-left: 12px;
+	font-size: 14px;
+}
+#footer-pic-2 {
+	width: 110px;
+	height: 35px;
+	margin-left: 100px;
+	margin-right: 90px;
+}
+.footer-text:hover {
+	color: #8080e5;
+	text-decoration: underline;
+	font-size: 14px;
+	font-weight: 100;
+}
+#body {
+    margin-top: -445px;
+}
+.hide {
+    color: #e5e5fc;
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 8px;
+}
+@media only screen and (max-width: 500px) {
+    #logo {
+        margin-left: 10px;
+    }
+    #join-now, #sign-in {
+        position: relative;
+        top: -77px;
+        left: 170px;
+    }
+    #box-1 {
+        width: 400px;
+        margin-left: 5px;
+        margin-top: -20px;
+    }
+    .footer-text {
+        float: none;
+    }
+    #footer-pic-2 {
+        margin-left: -3px;
+    }
+    #used-b {
+        margin-left: 5px;
+    } 
+    #see-products-p {
+        margin-left: 112px;
+    }
+    #main-img {
+        opacity: 0;
+        position: absolute;
+    }
+    h2 {
+        margin-left: -210px;
+    }
+    main {
+        width: 220px;
+        margin-left: -10px;   
+        height: 435px;
+    }
+    #main_item-1, #main_item-2, #main_item-3, #main_item-4, #main_item-5 {
+        margin-left: -210px;
+        line-height: 19px;
+    }
+    #main-last {
+        position: relative;
+        top: -80px;
+        right: 210px;
+    }
+    article {
+        opacity: 0;
+        position: absolute;
+    }
+    #img5, #img4, #img3, #img2, #img1 {
+        margin-left: 10px;
+    }
+    .box {
+        margin-left: 1px;
+    }
+    #rule-under {
+        width: 430px;
+    }
+    .div {
+        margin-top: -390px;
+    }
+    .buttons {
+        margin-left: 70px;
+        position: relative;
+        top: 1px;
+        padding: 2px 22px;
+    }
+}

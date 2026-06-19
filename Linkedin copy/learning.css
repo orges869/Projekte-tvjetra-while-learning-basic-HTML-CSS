@@ -1,0 +1,453 @@
+a {
+    text-decoration: none;
+    color: grey;
+}
+#responsive {
+    opacity: 0;
+    position: absolute;
+}
+header {
+	width: 100%;
+	background-color: white;
+	height: 78px;
+	margin-top: -16px;
+	z-index: 1;
+	position: fixed;
+}
+#fixed-header {
+	width: 100%;
+	position: fixed;
+	margin-top: 78px;
+}
+.header-li-float-left {
+	float: left;
+	list-style-type: none;
+}
+.float {
+	float: left;
+	list-style-type: none;
+}
+.header-icons {
+	width: 23px;
+	height: 23px;
+	opacity: 0.8;
+	margin-left: 8px;
+	margin-top: 15px;
+}
+#logo {
+	width: 180px;
+	height: 40px;
+	margin-left: 222px;
+	margin-right: 35px; 
+	margin-top: 26px;
+}
+#sign-in {
+	border-radius: 35px;
+	background-color: white;
+	color: blue;
+	border-color: blue;
+	border: 1px solid;
+	padding: 12px 26px;
+	font-family: monospace;
+	font-size: 15px;
+	font-weight: bold;
+	margin-top: 26px;
+}
+#parent-1-item-1 {
+    text-align: center;
+}
+#parent-2-item-1 {
+    color: #929191f1;
+    font-size: 15px;
+    margin-left: 13px;
+}
+.span-items {
+    font-family: monospace;
+    font-weight: 200;
+    font-size: 14px;
+    margin-top: 10px;
+}
+#search {
+    width: 21x;
+    height: 22px;
+    margin-top: 7px;
+    margin-left: 7px;
+}
+#parent-1 {
+    width: 100px;
+}
+#parent-2 {
+    width: 460px;
+}
+#parent-3 {
+    width: 40px;
+    border: none;
+}
+.spans {
+    height: 38px;   
+    background-color: #f2f2fe;
+    display: inline-block;
+    margin-top: 29px;
+    border-right: 1px solid;
+    border-color: #bababa;
+}
+#free-trial {
+    margin-top: 36px;
+    margin-left: 30px;
+    margin-right: 20px;
+    font-weight: bold;
+    font-family: monospace;
+    font-size: 15px;
+}
+.buttons {
+	padding: 5px 23px;
+	border: 1px solid;
+	border-radius: 42px;
+	font-family: sans-serif;
+	font-size: 16px;
+	font-weight: 500;
+	background-color: white;
+	color: black;
+	border-color: grey;
+    margin-right: 3px;
+    margin-top: 8px;
+}
+#b-1, #b-1-r {
+    background-color: #057642;
+    color: white;
+    font-size: 14px;
+    margin-left: 222px; 
+}
+#long {
+    width: 100%;
+    height: 35px;
+    background-color: #ebedf5;
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+.p {
+    margin-top: 9px;
+    font-family: sans-serif;    
+    font-size: 13px;
+    list-style-type: none;
+    float: left;
+    width: 120px;
+    text-align: center;
+    font-weight: bold;
+}
+#sec-1img, #sec-2img, #sec-3img, #sec-4img, #sec-5img, #sec-6img, #sec-7img, #sec-8img, #sec-9img, #sec-10img {
+    width: 236px;
+    height: 130px;
+    margin-bottom: -142px;
+}
+#sec-2img, #sec-3img, #sec-4img, #sec-5img, #sec-6img, #sec-7img, #sec-8img, #sec-9img, #sec-10img {
+    margin-top: 92px;
+}
+.grey {
+    font-size: 13px;
+    color: grey;
+    font-family: sans-serif;
+    font-weight: bold;
+    margin-left: 250px;
+}
+.bold {
+    font-size: 16px;
+    color: black;
+    font-family: sans-serif;
+    font-weight: bold;
+    margin-left: 250px;
+}
+.normal {
+    font-size: 15px;
+    font-family: monospace;
+    margin-left: 250px;
+}
+#browse-text {
+    margin-left: 222px;
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    opacity: 0.8;
+}
+#sec-1, #sec-2, #sec-3, #sec-4, #sec-5, #sec-6, #sec-7, #sec-8, #sec-9, #sec-10 {
+    margin-left: 222px;
+}
+#explore-text {
+    margin-left: 80%;
+    font-size: 19px;
+    font-family: sans-serif;
+    opacity: 0.9;
+}
+#text-div-button-spo-di-qfar-emri-me-ju-lan-ktyne-se-as-nuk-po-kan-prescription-tmir-sdi-ma-vlla {
+    border: 2px solid;
+    width: 250px;
+    border-color: #e3dedec9;
+    border-radius: 15px;
+    height: 150px;
+    margin-left: 80%;
+}
+#buy-for-team {
+    border-color: #0A66C2;
+    color: #0A66C2;
+    font-size: 14px;
+    font-weight: bold;
+    margin-left: 38px;
+}
+#text-buy {
+    margin-left: 19px;
+    opacity: 0.9;
+    font-family: sans-serif;   
+    padding-top: 10px; 
+}
+#after-secs {
+    width: 835px;
+    margin-left: 222px;
+    margin-top: -230px;
+    opacity: 0.4;
+}
+#sign-in-to-see-text-p {
+    margin-left: 222px;
+    font-size: 22px;
+    font-family: sans-serif;
+    opacity: 0.9;   
+}
+#sign-in-too-see-button-b {
+	border-radius: 35px;
+	background-color: #3737f0;
+	color: white;
+	border-color: #3737f0;
+	border: 1px solid;
+	padding: 13px 26px;
+	font-family: sans-serif;    
+    font-weight: 300;
+	margin-top: 16px;
+    font-size: 18px;
+    margin-left: 222px;
+    margin-bottom: 80px;
+}
+.row {
+	list-style-type: none;
+	color: grey;
+	font-size: 15px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: 200;
+	margin-top: 7px;
+	margin-left: 100px;
+}
+#item-1 {
+	color: #2d2d2d;
+	font-weight: bold;
+	font-size: 16px;
+	padding-top: 30px;
+}
+#item-1-2 {
+	color: #2d2d2d;
+	font-weight: bold;
+	font-size: 16px;
+	padding-top: 30px;
+}
+#item-1-3 {
+	color: #2d2d2d;
+	font-weight: bold;
+	font-size: 16px;
+	padding-top: 30px;
+}
+#item-1-4 {
+	color: #2d2d2d;
+	font-weight: bold;
+	font-size: 16px;
+	padding-top: 30px;
+}
+#footer-0 {
+	width: 100%;
+	height: 500px;
+	background-color: #e5e5f6; 
+}
+#footer-pic {
+	width: 115px;
+	height: 70px;
+	padding-top: 40px;
+	margin-left: 135px;
+	margin-right: 115px;
+}
+.footer-text {
+	list-style-type: none;
+	float: left;
+	font-family: Arial, Helvetica, sans-serif;
+	margin-left: 12px;
+	font-size: 14px;
+}
+#footer-pic-2 {
+	width: 110px;
+	height: 35px;
+	margin-left: 100px;
+	margin-right: 90px;
+}
+.footer-text:hover {
+	color: #8080e5;
+	text-decoration: underline;
+	font-size: 14px;
+	font-weight: 100;
+}
+@media only screen and (max-width: 500px) {
+    #parent-1 {
+        opacity: 0;
+    }
+    #parent-2 {
+        opacity: 0;
+    }
+    #parent-3 {
+        background-color: white;
+    }
+    #search {
+        opacity: 1;
+        margin-left: -583px;
+    }
+    #fixed-header {
+        position: relative;
+        top: 50px;
+        width: 430px;
+        left: -314px;
+    }
+    #long {
+        opacity: 0;
+    }
+    #logo {
+        margin-left: 20px;
+    }
+    #free-trial {
+        margin-left: -570px;
+    }
+    #sign-in {
+        position: relative;
+        top: 55px;
+        left: -810px;
+        padding: 7px 20px;
+    }
+    .last-min {
+        float: none;
+        list-style-type: none;
+    }
+    #b-1-r {
+        position: relative;
+        left: -205px;
+        top: 55px;
+    }
+    #b-2 {
+        margin-top: 60px;
+    }
+    #b-2-r, #b-3-r, #b-4-r, #b-5-r {
+        margin-left: 20px;
+        padding: 3px 23px;
+        position: relative;
+        top: 55px;
+    }
+    #browse-text {
+        position: relative;
+        left: -200px;
+    }
+    #sec-1 {
+        margin-left: 20px;
+        margin-bottom: 120px;
+    }
+    #sec-2 {
+        margin-left: 20px;
+        margin-bottom: 120px;
+    }
+    #sec-3 {
+        margin-left: 20px;
+        margin-bottom: 120px;
+    }
+    #sec-4 {
+        margin-left: 20px;
+        margin-bottom: 120px;
+    }
+    #sec-5 {
+        margin-left: 20px;
+        margin-bottom: 120px;
+    }
+    #sec-6 {
+        margin-left: 20px;
+        margin-bottom: 120px;
+    }
+    #sec-7 {
+        margin-left: 20px;
+        margin-bottom: 120px;
+    }
+    #sec-8 {
+        margin-left: 20px;
+        margin-bottom: 120px;
+    }
+    #sec-9 {
+        margin-left: 20px;
+        margin-bottom: 120px;
+    }
+    #sec-10 {
+        margin-left: 20px;
+        margin-bottom: 120px;
+    }
+    .grey {
+        position: relative;
+        top: 140px;
+        margin-left: 1px;
+    }
+    .bold {
+        position: relative;
+        top: 140px;
+        margin-left: 1px;
+    }
+    .normal {
+        position: relative;
+        top: 140px;
+        margin-left: 1px;
+    }
+    #after-secs-div {
+        opacity: 0;
+        position: absolute;
+    }
+    #text-div-button-spo-di-qfar-emri-me-ju-lan-ktyne-se-as-nuk-po-kan-prescription-tmir-sdi-ma-vlla {
+        margin-left: 20px;
+    }
+    #div-explore {
+        margin-top: 700px;
+        margin-left: -800px;
+    }
+    .footer-text {
+        float: none;
+    }
+    #footer-pic-2 {
+        margin-left: -3px;
+    }
+    header {
+        height: 129px;
+    }
+    #footer-0 {
+        background: none;
+        position: relative;
+        top: -500px;
+    }
+    .first-ul {
+        position: relative;
+        left: -250px;
+        margin-right: -200px;
+    }
+    .second-ul {
+        margin-left: -100px;
+    }
+    .third-ul {
+        margin-left: -100px;
+        margin-bottom: -400px;
+    }
+    footer {
+        margin-left: 15px;  
+    }
+    #responsive {
+        opacity: 1;
+        position: relative;
+    }
+    #b-5 {
+        opacity: 0;
+        position: absolute;
+    }
+}

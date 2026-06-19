@@ -1,0 +1,160 @@
+#html-and-css-image {
+	 width: 10%;
+	 height: 10%;
+	 position: relative;
+	 left: 380px;
+	 top: 73px;
+}
+#html {
+	position: relative;
+	left: 410px;
+	top: 54px;
+}
+#js-img {
+	 width: 10%;
+	 height: 10%;
+	 position: relative;
+	 left: 669px;
+	 top: -120px;
+ }
+#js {
+	 position: relative;
+	 left: 870px;
+	 top: -120px;
+ }
+#python-img {
+	 width: 5%;
+	 height: 5%;
+	 position: relative;
+	 left: 1332px;
+	 top: -258px;
+ }
+#python {
+	position: relative;
+	left: 1344px;
+	top: -263px;
+}
+#c-img {
+	width: 5%;
+	height: 5%;
+	position: relative;
+	top: -38px;
+	left: 423px;
+ }
+#c {
+	position: relative;
+	top: -23px;
+	left: 443px;
+}
+#swift-img {
+	width: 5%;
+	height: 5%;
+	position: relative;
+	top: -180px;
+	left: 870px;
+}
+#swift {
+	position: relative;
+	top: -175px;
+	left: 890px;
+}
+#java-img {
+	 width: 3%;
+	 height: 2%;
+	 position: relative;
+	 top: -332px;
+	 left: 1337px;
+ }
+ #java {
+	position: relative;
+	top: -328px;
+	left: 1343px;
+ }
+ #white-1 {
+	border: 2px solid;
+	border-radius: 30px;
+	border-color: #fa9f02;
+	width: 320px;
+	height: 250px;
+	position: absolute;
+	z-index: -1;
+	top: 62px;
+	left: 303px;
+ } 
+ #white-2 {
+	border: 2px solid;
+	border-radius: 30px;
+	border-color: #f6ff00;
+	width: 320px;
+	height: 250px;
+	position: absolute;
+	z-index: -1;
+	top: 62px;
+	left: 753px;
+ } 
+ #white-3 {
+	border: 2px solid;
+	border-radius: 30px;
+	border-color: #0062ff;
+	width: 320px;
+	height: 250px;
+	position: absolute;
+	z-index: -1;
+	top: 62px;
+	left: 1203px;
+ } 
+ #white-4 {
+	border: 2px solid;
+	border-radius: 30px;
+	border-color: #0062ff;
+	width: 320px;
+	height: 250px;
+	position: absolute;
+	z-index: -1;
+	top: 444px;
+	left: 303px;
+ } 
+ #white-5 {
+	border: 2px solid;
+	border-radius: 30px;
+	border-color: #fa9f02;
+	width: 320px;
+	height: 250px;
+	position: absolute;
+	z-index: -1;
+	top: 444px;
+	left: 753px;
+ } 
+ #white-6 {
+	border: 2px solid;
+	border-radius: 30px;
+	border-color: #f6ff00;
+	width: 320px;
+	height: 250px;
+	position: absolute;
+	z-index: -1;
+	top: 444px;
+	left: 1203px;
+ }
+ body {
+	 overflow-x: shown;
+	 overflow-y: hidden;
+ }
+#course {
+	position: absolute;
+	top: 335px;
+	left: 580px;
+	font-family: cursive;
+}
+#completed {
+	 position: relative;
+	 left: 380px;
+	 top: 53px;
+	 font-size: 20px;
+	 font-family: monospace;
+}
+#completed-progress {
+	 position: relative;
+	 left: 380px;
+	 top: -19px;
+}

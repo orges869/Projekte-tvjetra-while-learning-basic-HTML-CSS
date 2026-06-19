@@ -1,0 +1,389 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    li{
+        float: right;
+        font-size: 15px;
+        padding-top: 13px;
+        margin-left: 15px;
+        list-style-type: none;
+    }
+    a{
+        text-decoration: none;
+        color: white;
+    }
+    ul li a{
+        padding: 0 20px;
+        text-decoration: none;
+        color: white;
+        display: inline-block;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    li a::after{
+        content: '';
+        display: block;
+        height: 4px;
+        width: 0;
+        background: #2687f0;
+        transition:all.5s;
+    }
+
+    li a:hover::after{ 
+        width: 100%;
+    }
+    
+    .home{
+        background: url("bg1.avif");
+    }
+
+    .content {
+        padding: 5%;
+        padding-bottom: 18%;
+        padding-top: 12%;
+        color: transparent; 
+        font-weight: bold;
+        text-shadow: 0 0 0.5px white; 
+        font-size: 40px;
+    }
+    #smaller {
+        font-size: 25px;
+    }
+    .features {
+        padding: 50px 100px;
+    }
+    
+    .features .row {
+        display: flex;
+        align-items: center;
+        margin: 50px 0;
+    }
+    
+    .features .text-col, .features .img-col {
+        flex: 1;
+    }
+    
+    .features .text-col h2 {
+        font-size: 28px;
+        color: #133b4f;
+        margin-bottom: 20px;
+    }
+    
+    .features .text-col p {
+        font-size: 16px;
+        color: #333;
+        line-height: 1.5;
+    }
+    
+    .features .img-col img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+    
+    hr {
+        border: 0;
+        height: 1px;
+        background: #ccc;
+        margin: 40px 0;
+    }
+    
+    .img-col img {
+        opacity: 0;
+        transform: translateX(-100%);
+        transition: transform 1s, opacity 1s;
+    }
+    
+    .img-col.img-left img.in-view {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    
+    .img-col.img-right img {
+        transform: translateX(100%);
+        opacity: 0;
+        transition: transform 1s, opacity 1s;
+    }
+    
+    .img-col.img-right img.in-view {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+#header {
+    background-color: #3f51b5;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.nav-link {
+    margin-right: 20px;
+    color: #fff;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+    color: #ffc107;
+}
+
+
+.section {
+    padding: 50px 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #3f51b5;
+}
+
+
+#campaign-btn {
+    background-color: #2687f0;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#campaign-btn:hover {
+    background-color: #1e5aa7;
+}
+.hidden {
+    display: none;
+}
+
+
+.section-title {
+text-align: center;
+margin-bottom: 30px;
+color: #3f51b5;
+}
+
+
+.river-card {
+
+margin: 20px auto;
+padding: 20px;
+border: 1px solid #ddd;
+border-radius: 10px;
+text-align: center;
+max-width: 300px;
+background-color: #fff;
+box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.river-card img {
+max-width: 100%;
+border-radius: 10px;
+}
+
+
+.form-label {
+    display: block;
+    margin-bottom: 5px;
+    color: #3f51b5;
+    font-family: 'Courier New', Courier, monospace;
+    margin-left: 530px;
+}
+
+.form-input,
+.form-textarea {
+    width: 32%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-left: 530px;
+}
+
+.form-textarea {
+    resize: vertical;
+}
+
+.form-button {
+    background-color: #5265d1;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;  
+    margin-left: 735px;
+    margin-top: 15px;
+}
+
+.form-button:hover {
+    background-color: #ffc107;
+}
+.section-title {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#footer {
+    background-color: #3f51b5;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    bottom: 0;
+    width: 100%;
+}
+
+.container-1234 {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title-1234 {
+    text-align: center;
+    font-size: 2.5em;
+    margin: 40px 0;
+    color: #008080;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+.section-title-1234::after {
+    content: '';
+    width: 100px;
+    height: 4px;
+    background: #008080;
+    display: block;
+    margin: 10px auto;
+}
+
+.project-section-1234 {
+    background: #fff;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.project-section-1234 h2 {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.project-section-1234 h2::before {
+    content: '';
+    width: 50px;
+    height: 3px;
+    background: #008080;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.project-section-1234 p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.project-section-1234 ul {
+    list-style: none;
+    padding: 0;
+    margin-left: 20px;
+}
+
+.project-section-1234 ul li {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.project-section-1234 ul li::before {
+    content: '\2713';
+    color: #008080;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.project-section-1234.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+#project-phases h2{
+  padding-bottom: 2%;
+}
+.projectiti {
+    position: relative;
+    bottom: 35px;
+    right: 550px;
+}
+
+/* General Styles */
+
+
+@media screen and (max-width: 768px) {
+    .features {
+        padding: 50px 20px;
+    }
+
+    .text-col h2 {
+        font-size: 24px;
+    }
+
+    .text-col p {
+        font-size: 14px;
+    }
+
+    .img-col img {
+        max-width: 80%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .content {
+        padding-bottom: 25%;
+        padding-top: 20%;
+        font-size: 30px;
+    }
+
+    .myh2-second {
+        margin-left: 20%;
+    }
+
+    .features .row {
+        flex-direction: column;
+    }
+
+    .features .text-col, .features .img-col {
+        width: 100%;
+    }
+
+    .img-col img {
+        margin: 20px auto;
+    }
+}
+
+/* Adjustments for smaller screens */
+@media only screen and (max-width: 768px) {
+    .form-label,
+    .form-input,
+    .form-textarea {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .form-button {
+        margin-left: 0;
+    }
+}

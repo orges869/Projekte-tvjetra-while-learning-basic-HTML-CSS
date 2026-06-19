@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+main{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+.wrapper{
+    display: flex;
+    flex-direction: column;
+}
+.top{
+    display: flex;
+}
+.icons{
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    padding-right: 30px;
+}
+.icons svg{
+    width: 30px;
+    height: 30px;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.song{
+    display: flex;
+}
+.song-info{
+    margin-left: 20px;
+}
+.song-on img{
+    width: 200px;
+    height: auto;
+}
+#top-artist{
+    margin-top: 7px;
+}
+#small-info{
+    font-size: 15px;
+}
+.actions{
+    display: flex;
+    gap: 25px;
+    margin-top: 55px;
+}
+.actions div{
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+}
+.actions div svg{
+    width: 28px;
+    height: 28px;
+}
+.tracklist{
+    display: flex;
+    flex-direction: row;
+    height: 210px;
+    overflow-y: scroll;
+    justify-content: space-between;
+    padding-top: 8px;
+}
+.tracklist div{
+    display: flex;
+    flex-direction: column;
+    margin-top: 2px;
+}
+.bottom{
+    display: flex;
+}
+.bottom img{
+    width: 125px;
+    height: auto;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    margin-left: 12px;
+    justify-content: space-evenly;
+}
+.actions-bottom{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.actions-bottom svg{
+    width: 28px;
+    height: 28px;
+}
+.text-bottom-actions{
+    width: 720px;
+    display: flex;
+    justify-content: space-between;
+}
+.bottom{
+    margin-top: 15px;
+}
+#on-action{
+    display: none;
+    cursor: pointer;
+}
+#playB{
+    display: block;
+    cursor: pointer;
+}

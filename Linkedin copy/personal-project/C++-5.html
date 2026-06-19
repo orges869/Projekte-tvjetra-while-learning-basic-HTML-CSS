@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> C++ Lesson 5 </title>
+        <link rel = "stylesheet" href = "C++-5.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <li> <a href = "C++.html"> <img id = "logo" src = "images/c++ logo.png" alt = "the C++ logo"> </a> </li>
+            <li> <p class = "js"> C++, </p> </li>
+            <li> <p class = "ez"> Become a Proffesional Game Developer! </p> </li>
+            <li> <p id = "learn"> Learning with </p> <p id = "l"> LinkedIn </p> </li>
+            <br> <br> <br> <br>
+            <hr>
+        </header>
+        <p style = "opacity: 0;"> Fix </p>
+        <main>
+            <h1> Last Lesson </h1>
+            <img id = "image" src = "images/ceecee.jpg" alt = "C++ logo">
+            <p id = "text"> 
+                Ever wondered how can you design a class in C++ which can’t be inherited. Java <br>
+                and C# programming languages have this feature built-in. You can use final keyword <br>
+                in java, sealed in C# to make a class non-extendable. <br> <br>
+
+                Below is a mechanism using which we can achieve the same behavior in C++. It makes <br>
+                use of a private constructor, virtual inheritance, and friend class. <br> <br>
+                
+                In the following code, we make the Final class non-inheritable. When a class Derived <br>
+                tries to inherit from it, we get a compilation error. <br> <br>
+
+                An extra class MakeFinal (whose default constructor is private) is used for our purpose. <br>
+                The constructor of Final can call the private constructor of MakeFinal as Final is a <br>
+                friend of MakeFinal. <br> <br>
+                If you are interested in C++ you can learn more at <a style = "color: #9bb8e7; text-decoration: underline;" href = "https://www.codecademy.com/?g_network=g&g_productchannel=&g_adid=624888211899&g_locinterest=9070038&g_keyword=c%2B%2B%20full%20course&g_acctid=243-039-7011&g_adtype=&g_keywordid=aud-726551140688:kwd-761261391508&g_ifcreative=&g_campaign=account&g_locphysical=9070446&g_adgroupid=102650142713&g_productid=&g_source={sourceid}&g_merchantid=&g_placement=&g_partition=&g_campaignid=10074200771&g_ifproduct=&utm_id=t_aud-726551140688:kwd-761261391508:ag_102650142713:cp_10074200771:n_g:d_c&utm_source=google&utm_medium=paid-search&utm_term=c%2B%2B%20full%20course&utm_campaign=ROW_Language:_Basic_-_Exact&utm_content=624888211899&g_adtype=search&g_acctid=243-039-7011&gclid=CjwKCAiAzJOtBhALEiwAtwj8tmouwNx5vKV8AlyP6xf7xQ0q80AZU19cvR_VP_dUeHq1URBXB3kheRoCCeYQAvD_BwE"> Learn C++ </a>
+            </p>
+        </main>
+        <footer>
+			<li class = "footer-text"> <a class = "footer-text" href = "#"> <img id = "footer-pic-2" src = "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxuyOslkWw7Bu2l0DTgtrZr-GD_9WjzXV2Qw_HxsE7wE8PdMBg" alt = "the linkedin logo in black"> </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> © 2023 </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> About </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Acessibility </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> User Agreement </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Privacy Policy </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Cookie Policy </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Copyright Policy </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Brand Policy </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Guest Controls </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Community Guidelines </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Languages </a> </li>
+		</footer>
+    </body>
+</html>

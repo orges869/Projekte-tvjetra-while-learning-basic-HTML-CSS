@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> MySQL Lesson 5 </title>
+        <link rel = "stylesheet" href = "mysql-5.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <li> <a href = "MySQL.html"> <img id = "logo" src = "images/Mysqllogo.png" alt = "the MySQL logo"> </a> </li>
+            <li> <p class = "js"> MySQL, </p> </li>
+            <li> <p class = "ez"> Manage Web Database Proffesionaly! </p> </li>
+            <li> <p id = "learn"> Learning with </p> <p id = "l"> LinkedIn </p> </li>
+            <br> <br> <br> <br>
+            <hr>
+        </header>
+        <p style = "opacity: 0;"> Fix </p>
+        <main>
+            <h1> Last Lesson </h1>
+            <img id = "image" src = "images/di kaqe.png" alt = "MySQL logo">
+            <p id = "text"> 
+                For index blocks, a special structure called the key cache (or key buffer) is <br>
+                maintained. The structure contains a number of block buffers where the most-used <br>
+                index blocks are placed. For data blocks, MySQL uses no special cache. Instead it <br>
+                relies on the native operating system file system cache. <br> <br>
+
+                When the key cache is not operational, index files are accessed using only the native <br>
+                file system buffering provided by the operating system. (In other words, table index <br>
+                blocks are accessed using the same strategy as that employed for table data blocks.) <br> <br>
+
+                An index block is a contiguous unit of access to the MyISAM index files. Usually the size <br>
+                of an index block is equal to the size of nodes of the index B-tree. <br>
+                (Indexes are represented on disk using a B-tree data structure. Nodes at the bottom <br>
+                of the tree are leaf nodes. Nodes above the leaf nodes are nonleaf nodes.) <br> <br>
+
+                All block buffers in a key cache structure are the same size. This size can be equal to, <br>
+                greater than, or less than the size of a table index block. Usually one these two <br>
+                values is a multiple of the other. <br> <br>
+
+                If you are interested in MySQL you can learn more at <a style = "color: #9bb8e7; text-decoration: underline;" href = "https://codefinity.com/start/sql?utm_source=google&utm_medium=cpc&utm_campaign=20772935677&utm_content=158446600311&utm_term=sql&gad_source=1&gclid=CjwKCAiAkp6tBhB5EiwANTCx1Nko5E-ulkeUoJ1SGwhfANgCLvxZfKttjJi60Sa6Tz4a7ThWaJNJGRoC8T4QAvD_BwE"> Learn MySql with CodeFinity! </a>
+            </p>
+        </main>
+        <footer>
+			<li class = "footer-text"> <a class = "footer-text" href = "#"> <img id = "footer-pic-2" src = "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxuyOslkWw7Bu2l0DTgtrZr-GD_9WjzXV2Qw_HxsE7wE8PdMBg" alt = "the linkedin logo in black"> </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> © 2023 </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> About </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Acessibility </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> User Agreement </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Privacy Policy </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Cookie Policy </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Copyright Policy </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Brand Policy </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Guest Controls </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Community Guidelines </a> </li>
+			<li class = "footer-text" style = "margin-top: 10px;"> <a class = "footer-text" href = "#"> Languages </a> </li>
+		</footer>
+    </body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Our Rivers </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="home">
+        <nav>
+            <ul>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="#river-list">Rivers Saved</a></li>
+                <li><a href="#project">Our Project</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+        </nav>
+        <div class="content">
+            <h1>Advocate for our Rivers!</h1>
+            <p id = "smaller">Start your journey with us and float in our <br> clean rivers</p>
+        </div>
+    </div>
+
+<section class="features" id="about">
+    <h2 class="section-title">About Us</h2>
+    <br><br>
+    <div class="row">
+        <div class="text-col">
+            <h2>Start the journey</h2>
+            <p>Embark on a journey to save rivers, vital lifelines of our planet. Join hands, raise awareness, and take action for their preservation and restoration. Together, we thrive.
+            </p>
+        </div>
+        <div class="img-col img-right">
+            <img src="river2.png" alt="Advanced Software">
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="row">
+        <div class="img-col img-left">
+            <img src="river1.png" alt="s">
+        </div>
+        <div class="text-col">
+            <h2>Save our river</h2>
+            <p>Embark on a journey to save rivers, vital lifelines of our planet. Join hands, raise awareness, and take action for their preservation and restoration. Together, we thrive.
+            </p>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="row">
+        <div class="text-col">
+            <h2>Be happy when helping</h2>
+            <p>Embark on a journey to save rivers, vital lifelines of our planet. Join hands, raise awareness, and take action for their preservation and restoration. Together, we thrive.
+            </p>
+        </div>
+        <div class="img-col img-right">
+            <img src="river3.png" alt="Intelligent Priority Setting">
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="row">
+        <div class="img-col img-left">
+            <img src="river4.png" alt="Collaborative Task Management">
+        </div>
+        <div class="text-col">
+            <h2>Sign Up Online</h2>
+            <p>When we contribute to saving our rivers, we nurture happiness within ourselves and our communities, safeguarding precious ecosystems for a brighter future.
+            </p>
+        </div>
+    </div>
+</section>
+<section id="project">
+    <div class="container-1234">
+        <h1 class="section-title-1234">Our Project</h1>
+        
+        <div class="project-section-1234" id="project-intro">
+            <h2>Introduction to the Project</h2>
+            <p>Our mission is to restore and preserve the health of rivers through community involvement and sustainable practices.</p>
+        </div>
+        
+        <div class="project-section-1234" id="project-details">
+            <h2>Project Details</h2>
+            <p>We aim to address pollution, habitat destruction, and water management issues affecting rivers.</p>
+        </div>
+
+        <div class="project-section-1234" id="project-impact">
+            <h2>Impact and Benefits</h2>
+            <p>Our project will improve water quality, support biodiversity, and benefit local communities.</p>
+        </div>
+
+        <div class="project-section-1234" id="project-phases">
+            <h2>Project Phases</h2>
+            <ul>
+                <div class = "projectiti">
+                    <li>Planning Phase</li>
+                    <li>Implementation Phase</li>
+                    <li>Monitoring and Evaluation</li>
+                </div>
+            </ul>
+        </div>
+
+        <div class="project-section-1234" id="project-involvement">
+            <h2>Get Involved</h2>
+            <p>Join us as a volunteer or support us through donations.</p>
+        </div>
+    </div>
+</section>
+
+
+
+    
+    
+    
+    
+    
+    <section id="river-list" class="section">
+        <h2 class="section-title">Rivers Saved</h2>
+        <div class="river-card">
+            <img src="pejariver.jpg" alt="River 1" class="river-image">
+            <h3 class="river-title">Peja River</h3>
+            <button id="campaign-btn">Our Campaign</button>
+            <p id="campaign-text" class="hidden">The rejuvenation of Peja's river stands as a testament to our collective commitment to environmental stewardship. Through rigorous community engagement, innovative conservation methods, and sustainable practices, we revitalized the once-depleted river ecosystem. By implementing stringent pollution control measures, restoring natural habitats, and promoting responsible water usage, we safeguarded the river's health for future generations. Our concerted efforts demonstrate the transformative power of environmental activism, fostering a renewed sense of pride and harmony with nature in our community.</p>
+        </div>
+        
+    </section>
+
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Us</h2>
+        <form>
+            <label for="name" class="form-label">Name:</label>
+            <input type="text" id="name" name="name" class="form-input" required>
+            <label for="email" class="form-label">Email:</label>
+            <input type="email" id="email" name="email" class="form-input" required>
+            <label for="message" class="form-label">Message:</label>
+            <textarea id="message" name="message" rows="4" class="form-textarea" required></textarea> <br>
+            <button type="submit" class="form-button">Send</button>
+        </form>
+    </section>
+    
+    <footer id="footer">
+        <p> Rivers Campaign</p>
+        <b>All rights reserved C</b>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $(window).on('scroll', function() {
+                $('.img-col').each(function() {
+                    var elemTop = $(this).offset().top;
+                    var elemBottom = elemTop + $(this).outerHeight();
+                    var viewportTop = $(window).scrollTop();
+                    var viewportBottom = viewportTop + $(window).height();
+                    if (elemBottom > viewportTop && elemTop < viewportBottom) {
+                        $(this).find('img').addClass('in-view');
+                    }
+                });
+            });
+    
+            
+            $(window).trigger('scroll');
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
